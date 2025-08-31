@@ -1,0 +1,33 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: asdfew8ik-deployment
+  labels:
+    app: asdfew8ik
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: asdfew8ik
+  template:
+    metadata:
+      labels:
+        app: asdfew8ik
+    spec:
+      containers:
+      - name: asdfew8ik
+        image: nginx:1.21
+        ports:
+        - containerPort: 80
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: asdfew8ik-service
+spec:
+  selector:
+    app: asdfew8ik
+  ports:
+  - port: 80
+    targetPort: 80
+  type: LoadBalancer

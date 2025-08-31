@@ -1,0 +1,10 @@
+openapi: 3.0.1
+info:
+  title: asdfew8ik
+  x-cortex-tag: asdfew8ik
+  x-cortex-git:
+    github:
+      repository: cremerica/asdfew8ik
+  x-cortex-custom-metadata:
+    cortex-template-version: 0.1
+    cortex-generated-timestamp: 2025-08-31T21:44:34.385140563
